@@ -1,0 +1,14 @@
+node_modules
+*.log 
+.DS_Store
+coverage/
+dist/
+build/
+.nyc_output/
+test/
+tests/
+*.test.js
+*.spec.js
+docs/
+.vscode/
+.idea/
